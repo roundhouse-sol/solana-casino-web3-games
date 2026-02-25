@@ -1,0 +1,1 @@
+//# sourceMappingURL=funding.js.map

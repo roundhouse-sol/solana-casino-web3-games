@@ -1,0 +1,2 @@
+declare const HOUSE_EDGE_THRESHOLD = 2.5;
+declare const HOUSE_EDGE_ABOVE_THRESHOLD = 0.03;
